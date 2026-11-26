@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>DrainBar</title>
         <item>
-            <title>0.3.13</title>
-            <pubDate>Thu, 29 Oct 2026 08:56:48 -0400</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
+            <title>0.3.14</title>
+            <pubDate>Thu, 26 Nov 2026 17:37:41 -0500</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://jtenenbaum1.github.io/drainbar-updates/DrainBar-0.3.13-22.zip" length="1898308" type="application/octet-stream" sparkle:edSignature="5yp/cNgYamyEbKWrc1xcdBHictdW5iGR2wSjSuWSKggXgHK1rEqH8HtiZ308SxjZ1MCvYYH5jO88JfVwGWqoBw=="></enclosure>
+            <enclosure url="https://jtenenbaum1.github.io/drainbar-updates/DrainBar-0.3.14-23.zip" length="1934276" type="application/octet-stream" sparkle:edSignature="Lamf7hCOA01caJhQKQVDiZSrNmazfZeIMTOmAJjChKkkTtvQTvJID1svl6xXFbKayJ4JQKZYu7knj4DY9WnGDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cRfwz0KHU1VvswdkT+76QFqlfJObYn7pxM8FTN2khuM3g1mE2maRim3sYixVi1Uo1UBJwrfK2Z1av3ggJiY6Bg==
+edSignature: x1axGPlcEshcPT6V4gnwC3D5uHVvefllp5byeiPqifyKXmOUEb6hriSKFZORLaY+kQkXedGIyuspmIsyNVHUDw==
 length: 1112
 -->
